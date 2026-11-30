@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>اسلامي اپ</title>
+<style>
+:root{--bg:#f3f7f4;--card:#fff;--ink:#12261c;--mut:#6b7f74;--g:#0e7a4b;--g2:#0a4d33;--gold:#e8b23a;--line:#dbe6df;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1a13;--card:#12281d;--ink:#e6f2ea;--mut:#8fa89a;--g:#2fb877;--g2:#0a4d33;--line:#1f3a2b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1a13;--card:#12281d;--ink:#e6f2ea;--mut:#8fa89a;--g:#2fb877;--g2:#0a4d33;--line:#1f3a2b;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic","Amiri",Tahoma,sans-serif;max-width:480px;margin:auto;position:relative;overflow:hidden}
+.scr{display:none;height:100%;overflow-y:auto;padding:0 14px 90px}
+.scr.on{display:block}
+.hero{margin:0 -14px;padding:22px 20px 70px;color:#fff;background:linear-gradient(160deg,#0a2a3d,#0a4d33 70%);border-radius:0 0 28px 28px}
+.hero select{background:rgba(255,255,255,.15);color:#fff;border:0;border-radius:20px;padding:6px 12px;font:inherit}
+.hero select option{color:#000}
+.nxt{text-align:center;margin-top:14px}
+.nxt b{font-size:22px}.nxt .t{font-size:46px;font-weight:700;letter-spacing:1px;direction:ltr}
+.nxt small{opacity:.85;display:block;direction:ltr}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin-top:12px}
+.up{margin-top:-50px;position:relative}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.grid button,.bk{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 4px;font:inherit;color:var(--ink);cursor:pointer;text-align:center}
+.grid button span{display:block;font-size:28px}
+.row{display:flex;justify-content:space-between;align-items:center;padding:13px 6px;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row.cur{background:color-mix(in srgb,var(--g) 15%,transparent);border-radius:12px;font-weight:700}
+.tm{direction:ltr;color:var(--g)}
+.trk{display:flex;justify-content:space-between}
+.trk div{text-align:center;font-size:13px}
+.dot{width:34px;height:34px;border-radius:50%;border:2px solid var(--g);margin:6px auto 0;display:grid;place-items:center;cursor:pointer;color:#fff}
+.dot.d{background:var(--g)}
+h2{font-size:20px;padding:18px 0 4px}
+.top{display:flex;align-items:center;gap:10px;padding:16px 0 4px}
+.top button{background:none;border:0;font-size:24px;color:var(--ink);cursor:pointer}
+.tabs{position:absolute;bottom:0;inset-inline:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px))}
+.tabs button{flex:1;background:none;border:0;font:inherit;font-size:12px;color:var(--mut);cursor:pointer}
+.tabs button.on{color:var(--g);font-weight:700}
+.tabs i{display:block;font-style:normal;font-size:22px}
+.sur{display:flex;gap:12px;align-items:center;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.sur em{font-style:normal;width:34px;height:34px;border-radius:10px;background:color-mix(in srgb,var(--g) 15%,transparent);display:grid;place-items:center;font-size:13px;color:var(--g)}
+.sur span{font-size:20px}
+.ayat{font-family:"Amiri","Noto Naskh Arabic",serif;font-size:28px;line-height:2.3;text-align:center;padding:10px 2px}
+.bks{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.bk{aspect-ratio:3/4;display:grid;place-items:center;color:#fff;border:0;font-size:17px;font-weight:700;padding:8px}
+.comp{width:230px;height:230px;border-radius:50%;margin:20px auto;border:10px solid var(--g);position:relative;display:grid;place-items:center;background:var(--card);transition:transform .2s}
+.comp .nd{position:absolute;inset:0;transition:transform .3s}
+.comp .nd:before{content:"";position:absolute;top:10px;left:50%;margin-left:-9px;border:9px solid transparent;border-bottom:70px solid var(--gold);border-top:0}
+.comp .n{position:absolute;top:2px;left:50%;transform:translateX(-50%);font-size:12px;color:var(--mut)}
+.big{font-size:60px;text-align:center;direction:ltr;margin:20px 0}
+.btn{display:block;width:100%;background:var(--g);color:#fff;border:0;border-radius:16px;padding:14px;font:inherit;font-size:18px;cursor:pointer;margin-top:10px}
+.btn.o{background:none;color:var(--g);border:1px solid var(--g)}
+.tc{width:170px;height:170px;border-radius:50%;margin:10px auto;display:grid;place-items:center;font-size:56px;background:var(--g);color:#fff;border:0;cursor:pointer;font-family:inherit}
+#toast{position:absolute;bottom:90px;left:50%;transform:translateX(-50%);background:#000c;color:#fff;padding:8px 16px;border-radius:20px;font-size:14px;opacity:0;transition:.3s;pointer-events:none}
+</style>
+</head>
+<body>
+
+<section class="scr on" id="home">
+ <div class="hero">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+   <select id="city"></select><span id="hij" style="font-size:14px;opacity:.9"></span>
+  </div>
+  <div class="nxt"><b id="nn"></b><div class="t" id="nt">--:--</div><small id="cd"></small></div>
+ </div>
+ <div class="card up"><b>د لمانځه څارنه</b><div class="trk" id="trk" style="margin-top:8px"></div></div>
+ <div class="grid" style="margin-top:12px">
+  <button data-go="prayer"><span>🕌</span>لمونځ</button>
+  <button data-go="quran"><span>📖</span>قرآن</button>
+  <button data-go="qibla"><span>🧭</span>قبله</button>
+  <button data-go="tasbih"><span>📿</span>تسبیح</button>
+  <button data-go="library"><span>📚</span>کتابتون</button>
+  <button id="thm"><span>🌗</span>بڼه</button>
+ </div>
+</section>
+
+<section class="scr" id="prayer">
+ <h2>د لمانځه وختونه</h2><div id="pdate" style="color:var(--mut);font-size:14px"></div>
+ <div class="card" id="plist"></div>
+</section>
+
+<section class="scr" id="quran">
+ <h2>قرآن کریم</h2><div class="card" id="surs" style="padding:4px 14px"></div>
+</section>
+
+<section class="scr" id="reader">
+ <div class="top"><button data-go="quran">→</button><b id="rt" style="font-size:20px"></b></div>
+ <div class="card"><div class="ayat" id="rx"></div></div>
+</section>
+
+<section class="scr" id="library">
+ <h2>کتابتون</h2><div style="color:var(--mut);font-size:14px">ځانګړي برابر شوي ارزښتناک بریښنایي کتابونه</div>
+ <div class="bks" id="bks"></div>
+</section>
+
+<section class="scr" id="qibla">
+ <div class="top"><button data-go="home">→</button><b style="font-size:20px">د قبلې لوری</b></div>
+ <div class="comp" id="comp"><span class="n">N</span><div class="nd" id="nd"></div><span style="font-size:42px">🕋</span></div>
+ <div class="card" style="text-align:center">قبله له شمال څخه: <b id="qd" style="direction:ltr;display:inline-block"></b><br><small style="color:var(--mut)" id="qc"></small></div>
+ <button class="btn o" id="cmp">قطب نما چالانول</button>
+</section>
+
+<section class="scr" id="tasbih">
+ <div class="top"><button data-go="home">→</button><b style="font-size:20px">تسبیح</b></div>
+ <div class="big" id="cnt">0</div>
+ <button class="tc" id="tap">سبحان الله</button>
+ <button class="btn o" id="rst">بیا پیلول</button>
+</section>
+
+<div id="toast"></div>
+<nav class="tabs">
+ <button data-go="home" class="on"><i>🏠</i>کور</button>
+ <button data-go="prayer"><i>🕌</i>لمونځ</button>
+ <button data-go="quran"><i>📖</i>قرآن</button>
+ <button data-go="library"><i>📚</i>کتابتون</button>
+</nav>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const CITIES={"کابل":[34.53,69.17,4.5],"کندهار":[31.61,65.71,4.5],"اسلام آباد":[33.69,73.05,5],"مدینه":[24.47,39.61,3],"مکه":[21.42,39.83,3],"دبی":[25.2,55.27,4]};
+const PN=["فجر","لمر خاته","ماسپښین","ماسدیګر","ماښام","ماخستن"];
+const store={g(k,d){try{const v=localStorage.getItem(k);return v===null?d:JSON.parse(v)}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const R=Math.PI/180,sin=x=>Math.sin(x*R),cos=x=>Math.cos(x*R),tan=x=>Math.tan(x*R);
+const acos=x=>Math.acos(Math.max(-1,Math.min(1,x)))/R, fix=(x,a)=>x-a*Math.floor(x/a);
+function calc(lat,lng,tz,d){
+ const jd=Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(),12)/864e5+2440587.5-2451545;
+ const g=fix(357.529+.98560028*jd,360),q=fix(280.459+.98564736*jd,360);
+ const L=fix(q+1.915*sin(g)+.02*sin(2*g),360),e=23.439-4e-7*jd;
+ const RA=fix(Math.atan2(cos(e)*sin(L),cos(L))/R,360)/15,eq=q/15-RA;
+ const dec=Math.asin(sin(e)*sin(L))/R,noon=12+tz-lng/15-fix(eq+12,24)+12;
+ const T=a=>acos((-sin(a)-sin(lat)*sin(dec))/(cos(lat)*cos(dec)))/15;
+ const as=Math.atan(1/(2+tan(Math.abs(lat-dec))))/R;
+ const ta=acos((sin(as)-sin(lat)*sin(dec))/(cos(lat)*cos(dec)))/15;
+ return[noon-T(18),noon-T(.833),noon+.03,noon+ta,noon+T(.833),noon+T(17)];
+}
+const fmt=h=>{h=fix(h,24);let m=Math.round(h*60);return String(Math.floor(m/60)%24).padStart(2,"0")+":"+String(m%60).padStart(2,"0")};
+let city=store.g("city","کابل"),times=[];
+function render(){
+ const[c]=[CITIES[city]];times=calc(c[0],c[1],c[2],new Date());
+ const now=new Date(),nh=now.getHours()+now.getMinutes()/60;
+ let ni=times.findIndex(t=>t>nh);const tomorrow=ni<0;if(tomorrow)ni=0;
+ $("#nn").textContent="راتلونکی: "+PN[ni];$("#nt").textContent=fmt(times[ni]);
+ let diff=(times[ni]+(tomorrow?24:0)-nh)*60,h=Math.floor(diff/60),m=Math.floor(diff%60);
+ $("#cd").textContent="پاتې: "+h+"h "+m+"m";
+ const cur=(ni+5)%6;
+ $("#plist").innerHTML=PN.map((n,i)=>`<div class="row${i==cur?" cur":""}"><span>${n}</span><span class="tm">${fmt(times[i])}</span></div>`).join("");
+ try{$("#hij").textContent=new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric"}).format(now)}catch(e){}
+ $("#pdate").textContent=now.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"})+" — "+city;
+ const bearing=fix(Math.atan2(sin(39.8262-c[1]),cos(c[0])*tan(21.4225)-sin(c[0])*cos(39.8262-c[1]))/R,360);
+ $("#qd").textContent=bearing.toFixed(1)+"°";window.QB=bearing;setNeedle(0);
+}
+$("#city").innerHTML=Object.keys(CITIES).map(k=>`<option ${k==city?"selected":""}>${k}</option>`).join("");
+$("#city").onchange=e=>{city=e.target.value;store.s("city",city);render();toast("ښار بدل شو: "+city)};
+setInterval(render,30000);
+
+/* tracker */
+const dk="trk"+new Date().toDateString();let done=store.g(dk,[0,0,0,0,0]);
+const tn=[0,2,3,4,5];
+function drawTrk(){$("#trk").innerHTML=tn.map((p,i)=>`<div>${PN[p]}<div class="dot${done[i]?" d":""}" data-i="${i}">${done[i]?"✓":""}</div></div>`).join("");
+ $$(".dot").forEach(d=>d.onclick=()=>{done[d.dataset.i]^=1;store.s(dk,done);drawTrk()})}
+
+/* navigation */
+function go(id){$$(".scr").forEach(s=>s.classList.toggle("on",s.id==id));
+ const t={home:0,prayer:1,quran:2,reader:2,library:3}[id];$$(".tabs button").forEach((b,i)=>b.classList.toggle("on",i===t))}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(b.dataset.go)});
+
+/* quran */
+const S="الفاتحة،البقرة،آل عمران،النساء،المائدة،الأنعام،الأعراف،الأنفال،التوبة،يونس،هود،يوسف،الرعد،إبراهيم،الحجر،النحل،الإسراء،الكهف،مريم،طه،الأنبياء،الحج،المؤمنون،النور،الفرقان،الشعراء،النمل،القصص،العنكبوت،الروم،لقمان،السجدة،الأحزاب،سبأ،فاطر،يس،الصافات،ص،الزمر،غافر،فصلت،الشورى،الزخرف،الدخان،الجاثية،الأحقاف،محمد،الفتح،الحجرات،ق،الذاريات،الطور،النجم،القمر،الرحمن،الواقعة،الحديد،المجادلة،الحشر،الممتحنة،الصف،الجمعة،المنافقون،التغابن،الطلاق،التحريم،الملك،القلم،الحاقة،المعارج،نوح،الجن،المزمل،المدثر،القيامة،الإنسان،المرسلات،النبأ،النازعات،عبس،التكوير،الانفطار،المطففين،الانشقاق،البروج،الطارق،الأعلى،الغاشية،الفجر،البلد،الشمس،الليل،الضحى،الشرح،التين،العلق،القدر،البينة،الزلزلة،العاديات،القارعة،التكاثر،العصر،الهمزة،الفيل،قريش،الماعون،الكوثر،الكافرون،النصر،المسد،الإخلاص،الفلق،الناس".split("،");
+const TXT={1:"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ﴿١﴾ ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ ﴿٢﴾ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ ﴿٣﴾ مَٰلِكِ يَوْمِ ٱلدِّينِ ﴿٤﴾ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾ ٱهْدِنَا ٱلصِّرَٰطَ ٱلْمُسْتَقِيمَ ﴿٦﴾ صِرَٰطَ ٱلَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ ٱلْمَغْضُوبِ عَلَيْهِمْ وَلَا ٱلضَّآلِّينَ ﴿٧﴾",
+112:"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ هُوَ ٱللَّهُ أَحَدٌ ﴿١﴾ ٱللَّهُ ٱلصَّمَدُ ﴿٢﴾ لَمْ يَلِدْ وَلَمْ يُولَدْ ﴿٣﴾ وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌۢ ﴿٤﴾",
+113:"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ ﴿١﴾ مِن شَرِّ مَا خَلَقَ ﴿٢﴾ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ﴿٣﴾ وَمِن شَرِّ ٱلنَّفَّٰثَٰتِ فِى ٱلْعُقَدِ ﴿٤﴾ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ ﴿٥﴾",
+114:"بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ ﴿١﴾ مَلِكِ ٱلنَّاسِ ﴿٢﴾ إِلَٰهِ ٱلنَّاسِ ﴿٣﴾ مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ ﴿٤﴾ ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ ﴿٥﴾"};
+$("#surs").innerHTML=S.map((n,i)=>`<div class="sur" data-n="${i+1}"><em>${i+1}</em><span>سورة ${n}</span></div>`).join("");
+$("#surs").onclick=e=>{const r=e.target.closest(".sur");if(!r)return;const n=+r.dataset.n;
+ $("#rt").textContent="سورة "+S[n-1];$("#rx").textContent=TXT[n]||"د دې سورت بشپور متن د اپ په بشپړ نسخه کې اضافه کیږي.";go("reader")};
+
+/* library */
+const B=[["یاسین","#b3263a"],["عصر شریف","#7a1f2b"],["ختم","#8c1d1d"],["تسبیحات","#3f6b1f"],["ختم دعا","#a02b3a"],["لمونځ","#6aa84f"],["روژه","#b58a55"],["د اذان دعا","#1d1d1d"],["د وداع خطبه","#0e6b3a"],["ایمهال","#3a2415"],["د خوب تعبیر","#3b1b5a"],["حدیث","#0a4d6b"]];
+$("#bks").innerHTML=B.map(b=>`<button class="bk" style="background:${b[1]}">${b[0]}</button>`).join("");
+$("#bks").onclick=e=>{if(e.target.closest(".bk"))toast("دا کتاب ډیر ژر اضافه کیږي")};
+
+/* qibla */
+let hd=0;function setNeedle(h){hd=h;$("#nd").style.transform=`rotate(${(window.QB||0)}deg)`;$("#comp").style.transform=`rotate(${-h}deg)`;}
+$("#cmp").onclick=async()=>{try{
+ if(typeof DeviceOrientationEvent!=="undefined"&&DeviceOrientationEvent.requestPermission){if(await DeviceOrientationEvent.requestPermission()!=="granted")return}
+ const f=e=>{const h=e.webkitCompassHeading??(e.alpha!=null?360-e.alpha:null);if(h!=null){setNeedle(h);$("#qc").textContent="دقت: لوړ"}};
+ addEventListener("deviceorientationabsolute",f);addEventListener("deviceorientation",f);toast("تلیفون د مخې په لور ونیسئ")}catch(e){toast("قطب نما نشته")}};
+
+/* tasbih */
+let c=store.g("tc",0);const cn=()=>$("#cnt").textContent=c;
+$("#tap").onclick=()=>{c++;store.s("tc",c);cn();if(c%33==0&&navigator.vibrate)navigator.vibrate(60)};
+$("#rst").onclick=()=>{c=0;store.s("tc",0);cn()};
+
+/* theme + toast */
+$("#thm").onclick=()=>{const r=document.documentElement,d=r.dataset.theme!=="dark"&&!(matchMedia("(prefers-color-scheme:dark)").matches&&!r.dataset.theme);r.dataset.theme=d?"dark":"light"};
+function toast(t){const e=$("#toast");e.textContent=t;e.style.opacity=1;setTimeout(()=>e.style.opacity=0,1800)}
+cn();drawTrk();render();
+</script>
+</body>
+</html>
